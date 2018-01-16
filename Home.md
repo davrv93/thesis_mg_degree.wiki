@@ -1,0 +1,2 @@
+ I'm Samuel David Roncal Vidal, I'm 24 years old, I'm Peruvian. I'm currently studying a Magister degree on Systems Engineering with Software Engineering mention, I wanna do my Thesis for the Degree, 
+the objective of my Thesis Degree its to build and Alghorithm inside and App that can identify and prevent some Depression diagnostics with an accurate of 80%
